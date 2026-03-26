@@ -1,0 +1,73 @@
+/*Elements*/
+h1 {
+  font-size: 100px;
+  font-weight: bold;
+  padding: 10px 0;
+}
+
+p {
+  font-style: italic;
+  letter-spacing: 3px;
+}
+
+li {
+  list-style: none;
+}
+
+input {
+  padding: 8px 10px;
+}
+
+button {
+  color: white;
+  background: hsl(240, 99%, 67%);
+  border: 1px solid #fff;
+  border-radius: 0 8px 8px 0;
+  width: 32px;
+  height: 32px;
+}
+
+button:hover {
+  background: hsl(240, 94%, 69%);
+}
+
+button:active {
+  background: hsl(240, 92%, 59%);
+}
+
+/*Classes*/
+.header {
+  text-align: center;
+  padding-bottom: 10px;
+}
+
+.form {
+  text-align: center;
+  min-height: 36rem;
+}
+
+.list-container {
+  padding-left: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.lists {
+  padding: 0 10px;
+  margin: 20px;
+  margin: 20px auto;
+  max-width: 50%;
+}
+
+.lists > button {
+  margin-left: 20px;
+  margin-right: -10px;
+  width: 32px;
+  height: 32px;
+}
+
+.footer {
+  text-align: center;
+  margin-top: 10px;
+}
